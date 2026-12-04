@@ -1,0 +1,14 @@
+credential:
+  dashscope_apikey:
+    apikey: sk-ws-H.YYXHPDL.Nwcu.MEUCIEQkyTtwATHQ-nxvJQUn1rxZimdEIPaUiUYyajDt5A5DAiEA-OMhfJi0YIhh-zIQ-2LanhBQVoTCbQAlFAN1Y0UFy3Q
+function:
+  rerank:
+    model:
+      providers:
+        ali:
+          credential: dashscope_apikey
+          # url: https://dashscope.aliyuncs.com/api/v1/services/rerank/text-rerank/text-rerank
+  textEmbedding:
+    providers:
+      dashscope:
+        credential: dashscope_apikey

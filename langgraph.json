@@ -1,0 +1,15 @@
+{
+  "dependencies": [
+    "langchain",
+    "langchain-deepseek",
+    "langchain-tavily",
+    "python-dotenv"
+  ],
+  "graphs": {
+    "personal_chief": "./app/agents/personal_chief.py:agent"
+   
+  },
+   "PYTHONUTF8":1,
+  "env": ".env"
+  
+}
